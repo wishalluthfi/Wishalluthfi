@@ -1,6 +1,6 @@
 <?php
 
-require('./PropertyConstant.php');
+require('./Jasa.php');
 
 use Pbo\Marketplace\Jasa;
 use Pbo\Marketplace\produk;

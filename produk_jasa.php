@@ -28,4 +28,4 @@ echo "<br/>";
 echo "Total harga setelah pajak: Rp.".$produk->total();
 echo "<br/>";
 
-echo "Metode pembayaran: ".$produk->payment('tf');
+echo "Metode pembayaran: ".$produk->payment('virtual');
